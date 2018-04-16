@@ -7,8 +7,7 @@ The following process is proposed in an attempt to minimize disruptions by havin
 This proposed development process is broken down into several major activities:
 
 * Issue reporting (bugs, enhancements, or tasks)
-* New development
-* Resolving defects
+* Development
 * Release process
 
 ## Issue Reporting
@@ -25,7 +24,7 @@ To create an issue, perform the following steps:
 4. Enter any comments that may assist the person who works on resolving the issue
 5. Click on "Submit New Issue"
 
-## New Development
+## Development
 Before starting, make sure that the issue is assigned to you. This will signal to the rest of the team that you're going to be working on the issue.
 
 1. Update the issue to include time estimates by adding a comment including the estimated time to complete (10, 20, 30, 50, 80, 130, or 210 minutes) and minimum and maximum time estimates.
@@ -34,5 +33,14 @@ Before starting, make sure that the issue is assigned to you. This will signal t
 
 NOTE: Only commit files that you have modified, created, added, or deleted, and none other! Committing all changed files rather than only the ones you worked on will result in conflicts that require time and effort to resolve.
 
+NOTE: Only commit source and asset files necessary to build the project. Do not place EXEs, shared libraries, or anything else that is a derived artifact of the build process. (TODO - include a list of directories that should be in the repo and those that should be excluded)
+
 4. If you notice any merges to the "develop" branch that may affect your work, perform a merge from "develop" into your branch and resolve conflicts/fix problems as necessary. Doing this frequently greatly reduces the chances of causing conflicts or introducing bugs when your work is merged back into "develop" later.
 5. When you have resolved the issue, merge your branch into develop and perform a quick check to make sure that the project is still buildable/playable. Once you are satisfied that the "develop" branch contains your updates and the project is working properly, close the issue in Github.
+6. Add a comment to the issue that indicates how much actual time you spent working on the issue.
+
+## Release Process
+The release process assumes that the codebase in the "develop" branch is ready for release.
+
+1. Merge the "develop" branch into the "master" branch
+2. Tag the "master" branch with the release name/version
