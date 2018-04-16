@@ -6,7 +6,12 @@ The following process is proposed in an attempt to minimize disruptions by havin
 
 This proposed development process is broken down into several major activities:
 
-* New development
 * Issue reporting (bugs, enhancements, or tasks)
+* New development
 * Resolving defects
 * Release process
+
+## Issue Reporting
+It is important to create issues in the tracker for task management and time reporting. To create an issue, perform the following steps:
+
+1. In the Github project page, on the "Issues" tab, click on "Create Issue"
