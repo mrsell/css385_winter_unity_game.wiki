@@ -33,7 +33,7 @@ Before starting, make sure that the issue is assigned to you. This will signal t
 
 NOTE: Only commit files that you have modified, created, added, or deleted, and none other! Committing all changed files rather than only the ones you worked on will result in conflicts that require time and effort to resolve.
 
-NOTE: Only commit source and asset files necessary to build the project. Do not place EXEs, shared libraries, or anything else that is a derived artifact of the build process. (TODO - include a list of directories that should be in the repo and those that should be excluded)
+NOTE: Only commit source and asset files necessary to build the project. Do not place EXEs, shared libraries, or anything else that is a derived artifact of the build process. An initial ".gitignore" file was committed that should exclude most files/folders that are not necessary to share in the repository.
 
 4. If you notice any merges to the "develop" branch that may affect your work, perform a merge from "develop" into your branch and resolve conflicts/fix problems as necessary. Doing this frequently greatly reduces the chances of causing conflicts or introducing bugs when your work is merged back into "develop" later.
 5. When you have resolved the issue, merge your branch into develop and perform a quick check to make sure that the project is still buildable/playable. Once you are satisfied that the "develop" branch contains your updates and the project is working properly, close the issue in Github.
